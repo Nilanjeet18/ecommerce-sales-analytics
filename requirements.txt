@@ -1,0 +1,5 @@
+pandas
+matplotlib
+jupyter
+mysql-connector-python
+sqlalchemy
